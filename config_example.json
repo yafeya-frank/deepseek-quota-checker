@@ -1,0 +1,6 @@
+{
+  "deepseek_api_key": "your_deepseek_api_key_here",
+  "check_time": "09:00",
+  "notification_type": "desktop",
+  "log_level": "INFO"
+}

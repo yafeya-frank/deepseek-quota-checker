@@ -1,0 +1,76 @@
+{
+  "numStartups": 3,
+  "theme": "dark-daltonized",
+  "customApiKeyResponses": {
+    "approved": [
+      "43de9e199c7760cae3b4"
+    ],
+    "rejected": []
+  },
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "default-permission-mode-config": 1,
+    "terminal-setup": 1,
+    "memory-command": 1,
+    "theme-command": 3,
+    "powershell-tool-env": 3,
+    "status-line": 3,
+    "prompt-queue": 3,
+    "enter-to-steer-in-relatime": 3,
+    "todo-list": 3,
+    "install-github-app": 3,
+    "install-slack-app": 3
+  },
+  "firstStartTime": "2026-03-30T15:46:49.041Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "userID": "a911f5da6dfa48e3abef25a5b424f45a16383db2e5922f471776d9ab0d6e2ec3",
+  "changelogLastFetched": 1774886467254,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.87",
+  "opus1mMergeNoticeSeenCount": 3,
+  "lastReleaseNotesSeen": "2.1.87",
+  "projects": {
+    "C:/Users/yangf": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [],
+      "lastCost": 0,
+      "lastAPIDuration": 0,
+      "lastAPIDurationWithoutRetries": 0,
+      "lastToolDuration": 0,
+      "lastDuration": 88340,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 0,
+      "lastTotalOutputTokens": 0,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 0.66,
+      "lastFpsLow1Pct": 94.57,
+      "lastModelUsage": {},
+      "lastSessionId": "4a997c7e-ce89-4f12-96e4-9b30638be0ee",
+      "lastSessionMetrics": {
+        "frame_duration_ms_count": 57,
+        "frame_duration_ms_min": 0.15029999999387655,
+        "frame_duration_ms_max": 10.574299999999994,
+        "frame_duration_ms_avg": 1.0717350877192737,
+        "frame_duration_ms_p50": 0.7008000000023458,
+        "frame_duration_ms_p95": 2.086240000002716,
+        "frame_duration_ms_p99": 8.87940400000156
+      }
+    }
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "lastPlanModeUse": 1774886521543,
+  "showSpinnerTree": false
+}
